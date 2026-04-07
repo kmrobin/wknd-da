@@ -65,6 +65,12 @@
     ]
   },
   {
+    "id": "gallery",
+    "components": [
+      "gallery-item"
+    ]
+  },
+  {
     "id": "tabs",
     "components": [
       "tabs-item"

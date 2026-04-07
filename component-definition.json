@@ -251,6 +251,47 @@
           }
         },
         {
+          "title": "Gallery",
+          "id": "gallery",
+          "model": "gallery",
+          "filter": "gallery",
+          "plugins": {
+            "da": {
+              "rows": 0,
+              "columns": 0
+            }
+          }
+        },
+        {
+          "title": "Gallery Item",
+          "id": "gallery-item",
+          "model": "gallery-item",
+          "plugins": {
+            "da": {
+              "rows": 1,
+              "columns": 3,
+              "fields": [
+                {
+                  "name": "image",
+                  "selector": "div:nth-child(1)>picture>img[src]"
+                },
+                {
+                  "name": "imageAlt",
+                  "selector": "div:nth-child(1)>picture>img[alt]"
+                },
+                {
+                  "name": "text",
+                  "selector": "div:nth-child(2)"
+                },
+                {
+                  "name": "tags",
+                  "selector": "div:nth-child(3)>:first-child"
+                }
+              ]
+            }
+          }
+        },
+        {
           "title": "Hero",
           "id": "hero",
           "model": "hero",
